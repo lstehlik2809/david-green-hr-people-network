@@ -30,6 +30,9 @@ header {display:grid;grid-template-columns:1fr auto;align-items:center;column-ga
 .lead {font-size:1.09rem;margin-top:8px}
 .source {color:var(--muted);font-size:.94rem;margin-top:4px}
 .source span {padding:0 4px}
+#period {font-weight:inherit}
+.issues {display:flex;flex-wrap:wrap;gap:4px 14px;font-size:.92rem;margin-top:6px}
+.issues a {white-space:nowrap}
 .controls {display:grid;grid-template-columns:1.15fr 1fr 1fr auto;gap:clamp(20px,3vw,42px);padding:16px 21px;background:var(--pale);border-radius:10px;margin:22px 0 24px;align-items:center}
 label {font-weight:600;font-size:.96rem;gap:4px}
 input {font:inherit;background:white;border:1px solid var(--edge);border-radius:6px;color:var(--ink);min-width:0}
@@ -147,7 +150,7 @@ summary {padding:15px 0;font-size:1.1rem}
   .guide p {font-size:.85rem}
   #focus {padding:8px 10px;margin:0 0 12px}
   #frequency {display:block}
-  .focusActions {flex-wrap:wrap}
+  .focusActions {flex-wrap:wrap;max-width:100%}
   .focusActions button {padding:0 5px;font-size:.85rem}
   td,th {padding-inline:3px;font-size:.84rem}
   td button {font-size:.88rem}
@@ -159,7 +162,7 @@ summary {padding:15px 0;font-size:1.1rem}
   .actions button {padding:0 4px}
   .filter {grid-template-columns:62% 1fr}
   .filter label {font-size:.8rem}
-  .eyebrow svg,.article span {display:none}
+  .eyebrow svg,.article svg {display:none}
   .key {gap:5px;font-size:.78rem}
   .key svg {width:29px}
 }

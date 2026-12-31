@@ -7,13 +7,32 @@ function normalizeName(name) {
     .replace(/[’']/g,'').replace(/[-.,]/g,' ').replace(/\s+/g,' ').trim();
 }
 
-function start(nodes, edges) {
+function start({nodes, edges, total, maxShared}, issues) {
   const name = i => nodes[i][0];
   const count = i => nodes[i][1];
   const ids = nodes.map((_,i) => i).sort((a,b) => count(b)-count(a) || name(a).localeCompare(name(b),'en'));
   const keys = nodes.map(n => normalizeName(n[0]));
   const minimum = byId('minimum'), shared = byId('shared'), search = byId('search');
   const matches = byId('matches'), ranking = byId('ranking'), within = byId('within');
+  const opening = Math.ceil(total / 2);
+  minimum.max = total;
+  shared.max = maxShared;
+  minimum.value = shared.value = opening;
+  byId('period').textContent = total + ' monthly editions · April 2021 – ' + issues.at(-1).month;
+  function showSources(container, entries) {
+    container.replaceChildren();
+    container.hidden = !entries.length;
+    if (container.id === 'citations') container.append('Recent editions ');
+    for (const {month, url} of entries) {
+      const a = document.createElement('a');
+      a.textContent = month;
+      a.href = url;
+      a.target = '_blank';
+      a.rel = 'noopener';
+      container.append(a);
+    }
+  }
+  showSources(byId('sources'), issues);
   const perPage = 10;
   // Sort once. A pair has one record regardless of how many editions it shares.
   const sorted = edges.slice().sort((a,b) => b[2]-a[2]);
@@ -27,7 +46,7 @@ function start(nodes, edges) {
   const graph = createNetwork(nodes, select, id => {
     ranking.querySelector('.active')?.classList.remove('active');
     if (id !== null) byId('rank-'+id)?.classList.add('active');
-  });
+  }, total, maxShared);
   const button = (i, cls='') => {
     const b = document.createElement('button');
     b.className = cls;
@@ -61,7 +80,7 @@ function start(nodes, edges) {
     byId('rankTitle').textContent = focus ? 'Shared editions' : 'Editions per name';
     byId('rankIntro').textContent = focus
       ? 'With ' + name(selected) + ' · out of ' + count(selected)
-      : 'Out of 60 · Select a name to see its pairs.';
+      : 'Out of '+total+' · Select a name to see its pairs.';
     within.hidden = ranks.length<=20;
     within.value = '';
     listRanks();
@@ -82,7 +101,7 @@ function start(nodes, edges) {
         const label = document.createElement('span');
         label.textContent = name(i);
         const bar = document.createElement('i');
-        bar.style.width = 100*n/(focus ? count(selected) : 60) + '%';
+        bar.style.width = 100*n/(focus ? count(selected) : total) + '%';
         const unit = document.createElement('span');
         unit.className = 'sr';
         unit.textContent = (focus ? ' shared' : '')+(n===1?' edition':' editions');
@@ -135,7 +154,8 @@ function start(nodes, edges) {
       ranks = pairs.map(e => [other(e),e[2]]).sort((a,b) => b[1]-a[1] || count(b[0])-count(a[0]) || name(a[0]).localeCompare(name(b[0]),'en'));
       visible = [selected,...ranks.map(r => r[0])];
       byId('person').textContent = name(selected);
-      byId('frequency').textContent = count(selected)+' of 60 editions';
+      byId('frequency').textContent = count(selected)+' of '+total+' editions';
+      showSources(byId('citations'), issues.filter(issue => issue.names.includes(name(selected))));
       byId('allPairs').hidden = min===1 && weight===1;
       byId('adjusted').textContent = (lowered ? 'Minimums lowered for this search. ' : '')+
         (min===1 && weight===1 ? 'Showing all pairs with this name.' : 'The first minimum applies to other names.');
@@ -206,7 +226,7 @@ function start(nodes, edges) {
     refresh();
     byId('clear').focus({preventScroll:true});
   };
-  byId('reset').onclick = () => preset(30,30);
+  byId('reset').onclick = () => preset(opening,opening);
   byId('original').onclick = () => {
     preset(3,1);
     minimum.focus({preventScroll:true});
@@ -281,7 +301,7 @@ function start(nodes, edges) {
   refresh();
 }
 try {
-  start(rawNodes,rawEdges);
+  start(buildNetwork(rawNodes,rawEdges,newIssues), newIssues);
 } catch(error) {
   byId('explorer').hidden = true;
   byId('loading').hidden = false;

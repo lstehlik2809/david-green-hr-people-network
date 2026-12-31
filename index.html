@@ -6,6 +6,8 @@
   <title>Who appears in David Green’s newsletter? · People Analytics</title>
   <link rel="stylesheet" href="style.css">
   <script defer src="data.js"></script>
+  <script defer src="editions.js"></script>
+  <script defer src="merge.js"></script>
   <script defer src="network.js"></script>
   <script defer src="app.js"></script>
 </head>
@@ -19,10 +21,10 @@
       </svg>
       Network explorer
     </div>
-    <a class="article" href="https://blog-about-people-analytics.netlify.app/posts/2026-03-29-david-green-hr-people-sna-network/">Read the article <span aria-hidden="true">↗</span></a>
+    <a class="article" href="https://blog-about-people-analytics.netlify.app/posts/2026-03-29-david-green-hr-people-sna-network/">Read the article <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
     <h1>Who appears in David Green’s newsletter?</h1>
     <p class="lead">Each line connects names mentioned in the same edition. It does <strong>not</strong> imply a personal relationship.</p>
-    <p class="source">Best HR &amp; People Analytics Articles <span>·</span> 60 monthly editions <span>·</span> April 2021 – March 2026</p>
+    <p class="source">Best HR &amp; People Analytics Articles <span>·</span> <b id="period"></b></p>
   </header>
 
   <section class="controls" aria-label="Search and filters">
@@ -36,12 +38,12 @@
       <div id="popup" hidden><div id="matchStatus" role="status"></div><div id="matches" role="listbox" aria-label="Matching names"></div></div>
     </div>
     <div class="filter">
-      <label for="minimum">Min. editions per name <output for="minimum" id="nameMin">30</output></label>
-      <input type="range" min="1" max="60" value="30" id="minimum">
+      <label for="minimum">Min. editions per name <output for="minimum" id="nameMin"></output></label>
+      <input type="range" min="1" id="minimum">
     </div>
     <div class="filter">
-      <label for="shared">Min. shared editions <output for="shared" id="pairMin">30</output></label>
-      <input type="range" min="1" max="45" value="30" id="shared">
+      <label for="shared">Min. shared editions <output for="shared" id="pairMin"></output></label>
+      <input type="range" min="1" id="shared">
     </div>
     <div class="actions">
       <button id="all" class="primary">Show all</button>
@@ -52,7 +54,7 @@
   <noscript>Enable JavaScript to explore the network.</noscript>
   <div id="explorer" hidden>
     <div id="focus" hidden>
-      <div><strong id="person"></strong> <span id="frequency"></span><p id="adjusted"></p></div>
+      <div><strong id="person"></strong> <span id="frequency"></span><p id="adjusted"></p><p id="citations" class="issues"></p></div>
       <div class="focusActions">
         <button id="allPairs">All pairs with this name</button>
         <button id="clear">Clear selection <span aria-hidden="true">×</span></button>
@@ -110,11 +112,15 @@
     <summary>How to read the network</summary>
     <div class="notes">
       <h3>What counts as an appearance?</h3>
-      <p>Each name counts once per monthly edition, even if it appears several times. Closing “thank you” mentions are excluded. The source preserves names as recorded, including possible abbreviations, credentials and spelling variants. A name is not a verified identity.</p>
+      <p>Each name counts once per month. The first 60 editions (April 2021 to March 2026) retain the original counts, which exclude closing acknowledgements. From April 2026, we count people Green credits for a specific resource, including authors, researchers, editors, podcast hosts and guests, and tool creators. A thank-you for sharing, a sponsor tag or a place on an awards list alone doesn’t count. Some names may still appear under different spellings or abbreviations.</p>
+      <h3>Which editions can I check?</h3>
+      <p>Monthly links are available from April 2026. Select a name to see its recent sources or browse the editions below. The earlier data only contain totals for names and pairs.</p>
+      <p id="sources" class="issues"></p>
+      <p><a href="tools/credits.csv" download>Download the reviewed credits (CSV)</a></p>
       <h3>Why do some names appear together so often?</h3>
-      <p>Dave Ulrich appears in all 60 editions. Every other name therefore appears with his as often as it appears at all. Two names can occur in completely different articles in the same edition. The counts measure overlap in newsletter coverage, not collaboration or influence.</p>
+      <p>Two names can occur in completely different articles in the same edition. The counts measure overlap in newsletter coverage, not collaboration or influence.</p>
       <h3>What do the filters change?</h3>
-      <p>The first minimum applies to names. The second keeps pairs with at least that many shared editions, leaving qualifying names visible even without a line. The opening view uses half of the 60 editions for both thresholds. <strong>Show all</strong> sets both to one and clears any selection. <strong>Reset</strong> restores the opening view.</p>
+      <p>The first minimum applies to names. The second keeps pairs with at least that many shared editions, leaving qualifying names visible even without a line. The opening view uses half the editions, rounded up, for both thresholds. <strong>Show all</strong> sets both to one and clears any selection. <strong>Reset</strong> restores the opening view.</p>
       <button id="original">Use the original filters (3 editions, 1 shared)</button>
       <h3>How is the map drawn?</h3>
       <p>Larger, darker circles mean more editions. Thicker lines mean more shared editions. Position and distance serve only to arrange the names. Zoom in for more labels. In dense views, use the Pairs table for exact counts.</p>
