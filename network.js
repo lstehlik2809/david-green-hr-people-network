@@ -1,12 +1,12 @@
 'use strict';
-function createNetwork(nodes, select, markRank) {
+function createNetwork(nodes, select, markRank, total, maxShared) {
   const canvas = document.getElementById('network'), tip = document.getElementById('tip');
   const ctx = canvas.getContext('2d');
-  // Positions for the opening 20 names keep lines away from unrelated circles.
+  // Positions for the opening 15 names by rank keep lines away from unrelated circles.
   // These are display coordinates in percent, never data or proximity scores.
   const overview = [
-    [65,43],[30,72],[31,34],[17,40],[48,11],[50,80],[7,15],[20,7],[44,48],[34,5],
-    [35,91],[14,74],[62,7],[85,14],[90,34],[88,56],[84,80],[64,89],[71,69],[70,24]
+    [62,48],[27,46],[41,7],[46,29],[12,14],[7,62],[20,86],[62,6],
+    [79,10],[94,23],[94,69],[44,91],[79,87],[61,94],[85,45]
   ];
   let ids=[], pairs=[], focus=null, points=[], labels=[], width=0, height=0;
   let scale=1, dx=0, dy=0, hot=null, frame, background;
@@ -17,7 +17,7 @@ function createNetwork(nodes, select, markRank) {
   const overlaps = (a,b) => a.x < b.x+b.w+3 && a.x+a.w+3 > b.x && a.y < b.y+b.h+3 && a.y+a.h+3 > b.y;
   const onScreen = p => p.x>=0 && p.x<=width && p.y>=0 && p.y<=height;
   const narrow = () => width<560;
-  const isOpening = () => focus===null && ids.length===overview.length && ids.every(i=>i<overview.length);
+  const isOpening = () => focus===null && ids.length===overview.length;
 
   function layout() {
     const n=ids.length, compact=narrow(), opening=isOpening();
@@ -29,7 +29,7 @@ function createNetwork(nodes, select, markRank) {
     ids.forEach((i,k) => {
       let x,y;
       if (opening) {
-        const [u,v] = overview[i];
+        const [u,v] = overview[k];
         x = compact ? (v-50)*.022*rx : (u-50)*.023*rx;
         y = compact ? (u-50)*.0235*ry : (v-50)*.022*ry;
       } else if (focus!==null && n<=20) {
@@ -42,7 +42,7 @@ function createNetwork(nodes, select, markRank) {
         x = Math.cos(angle)*rx*distance;
         y = Math.sin(angle)*ry*distance;
       }
-      const t = count(i)/60;
+      const t = count(i)/total;
       const r = Math.max(2,Math.sqrt(t)*radius)*scale;
       const color = 'rgb('+[88,113,135].map((c,j) => Math.round(c+([13,69,88][j]-c)*t)).join(',')+')';
       points[i]={i,x:width/2+x*scale+dx,y:height/2+y*scale+dy,r,color};
@@ -53,9 +53,9 @@ function createNetwork(nodes, select, markRank) {
     const p = points[a], q = points[b];
     if ((p.x<0 && q.x<0)||(p.x>width && q.x>width)||(p.y<0 && q.y<0)||(p.y>height && q.y>height)) return;
     const density = Math.min(1,Math.sqrt(70/Math.max(1,pairs.length)));
-    ctx.globalAlpha = accent ? .93 : Math.max(.012,density*(.82+.18*w/45));
+    ctx.globalAlpha = accent ? .93 : Math.max(.012,density*(.82+.18*w/maxShared));
     ctx.strokeStyle = accent ? '#AD491C' : '#587187';
-    ctx.lineWidth = (1.45+3*Math.pow(w/45,2))*(accent ? 1.15 : Math.max(.4,density));
+    ctx.lineWidth = (1.45+3*Math.pow(w/maxShared,2))*(accent ? 1.15 : Math.max(.4,density));
     ctx.beginPath();
     ctx.moveTo(p.x,p.y);
     ctx.lineTo(q.x,q.y);
@@ -210,7 +210,7 @@ function createNetwork(nodes, select, markRank) {
       markRank(edge?null:target);
       tip.textContent = edge
         ? name(target[0])+' & '+name(target[1])+'\n'+target[2]+(target[2]===1?' shared edition':' shared editions')
-        : name(target)+'\n'+count(target)+' of 60 editions';
+        : name(target)+'\n'+count(target)+' of '+total+' editions';
       tip.hidden=false;
       schedule(false);
     }

@@ -1,0 +1,769 @@
+month,block,source_name,name,resource
+2026-04,1,Julie Bedard,Julie Bedard,article
+2026-04,1,Stacia Garr,Stacia Garr,article
+2026-04,7,Julius Schelstraete 🐺,Julius Schelstraete,podcast
+2026-04,7,Sven Smit,Sven Smit,podcast
+2026-04,7,Anu Madgavkar,Anu Madgavkar,podcast
+2026-04,37,Jan-Emmanuel De Neve,Jan-Emmanuel De Neve,article
+2026-04,37,Jeff Hancock,Jeff Hancock,article
+2026-04,37,Kate Niederhoffer,Kate Niederhoffer,article
+2026-04,41,Gregory Emerson,Gregory Emerson,research
+2026-04,41,Matthew Kropp,Matthew Kropp,research
+2026-04,41,Julie Bedard,Julie Bedard,research
+2026-04,41,"Lisa Krayer, PhD",Lisa Krayer,research
+2026-04,41,Viacheslav R.,Viacheslav R.,research
+2026-04,41,Megan Hsu,Megan Hsu,research
+2026-04,41,Luis Sanchez Boedo,Luis Sanchez Boedo,research
+2026-04,41,Diya Mohnot,Diya Mohnot,research
+2026-04,45,Elisa Pereira,Elisa Pereira,research
+2026-04,45,Alvin Wang Graylin,Alvin Wang Graylin,research
+2026-04,45,Erik Brynjolfsson,Erik Brynjolfsson,research
+2026-04,49,Alex Singla,Alex Singla,article
+2026-04,49,Alexander Sukharevsky,Alexander Sukharevsky,article
+2026-04,49,Eric Lamarre,Eric Lamarre,article
+2026-04,49,Kate Smaje,Kate Smaje,article
+2026-04,49,Rob Levin,Rob Levin,article
+2026-04,49,Sandra Durth,Sandra Durth,article
+2026-04,49,Julie Goran,Julie Goran,article
+2026-04,49,Bryan Hancock,Bryan Hancock,article
+2026-04,55,Andrew Marritt,Andrew Marritt,article
+2026-04,58,Alexis Fink,Alexis Fink,article
+2026-04,58,"Colby Kennedy Nesbitt, Ph.D.",Colby Kennedy Nesbitt,article
+2026-04,58,Yuyan Sun,Yuyan Sun,article
+2026-04,58,Tyler Weeks,Tyler Weeks,article
+2026-04,58,Cole Napper,Cole Napper,article
+2026-04,58,Kyle Davidson,Kyle Davidson,article
+2026-04,58,Max Blumberg,Max Blumberg,article
+2026-04,63,Phil Kirschner,Phil Kirschner,article
+2026-04,67,Erin Wilson Burns,Erin Wilson Burns,article
+2026-04,67,Dave Ulrich,Dave Ulrich,article
+2026-04,71,Paul Rubenstein,Paul Rubenstein,article
+2026-04,71,Amber Grewal,Amber Grewal,article
+2026-04,71,Dr Philip Gibbs,Philip Gibbs,article
+2026-04,71,Volker Schrank,Volker Schrank,article
+2026-04,77,Susan Cantrell,Susan Cantrell,article
+2026-04,77,Frances Symes,Frances Symes,article
+2026-04,77,Lucas Watanabe,Lucas Watanabe,article
+2026-04,77,Virginia Dillon,Virginia Dillon,article
+2026-04,77,Hannah Caplan,Hannah Caplan,article
+2026-04,81,Patrick Coolen,Patrick Coolen,article
+2026-04,81,Jaap Veldkamp,Jaap Veldkamp,article
+2026-04,85,Rafael Ramirez,Rafael Ramirez,article
+2026-04,85,Trudi Lang,Trudi Lang,article
+2026-04,85,Joakim Köhler,Joakim Köhler,article
+2026-04,85,Matt Mennell,Matt Mennell,article
+2026-04,89,Amy Lavoie,Amy Lavoie,research
+2026-04,89,Fresia Jackson,Fresia Jackson,research
+2026-04,89,"🤓 Heather Rose Walker, PhD 🤓",Heather Rose Walker,research
+2026-04,89,Jaime Gonzales,Jaime Gonzales,research
+2026-04,93,Jon Clifton,Jon Clifton,research
+2026-04,99,Connie Noonan Hadley,Connie Noonan Hadley,article
+2026-04,99,Sarah Wright,Sarah Wright,article
+2026-04,103,Dr Tomas Chamorro-Premuzic,Tomas Chamorro-Premuzic,podcast
+2026-04,103,Brooke Weddle,Brooke Weddle,podcast
+2026-04,103,Bryan Hancock,Bryan Hancock,podcast
+2026-04,103,Lucia Rahilly,Lucia Rahilly,podcast
+2026-04,103,Judith Wiese,Judith Wiese,podcast
+2026-04,103,William Kerr,William Kerr,podcast
+2026-04,103,Cole Napper,Cole Napper,podcast
+2026-04,103,Stacia Garr,Stacia Garr,podcast
+2026-04,103,Dani Johnson,Dani Johnson,podcast
+2026-04,103,Jacqui Canney,Jacqui Canney,podcast
+2026-04,103,Sam Ransbotham,Sam Ransbotham,podcast
+2026-04,107,Tracey Franklin,Tracey Franklin,video
+2026-04,107,Jason Averbook,Jason Averbook,video
+2026-04,111,"Kate O'Neill, CSP®",Kate O'Neill,book
+2026-04,119,Chris Eigeland,Chris Eigeland,podcast
+2026-04,119,Phil Kirschner,Phil Kirschner,podcast
+2026-04,119,Jamie Nevshehir,Jamie Nevshehir,podcast
+2026-04,119,Paul Rubenstein,Paul Rubenstein,podcast
+2026-04,119,"Kate O'Neill, CSP®",Kate O'Neill,podcast
+2026-04,119,Angela Geffre,Angela Geffre,podcast
+2026-04,119,Jacob Morgan,Jacob Morgan,podcast
+2026-04,119,Kenneth Matos,Kenneth Matos,podcast
+2026-04,119,Connie Noonan Hadley,Connie Noonan Hadley,podcast
+2026-04,119,Hebba Youssef,Hebba Youssef,podcast
+2026-04,123,Toby Stuart,Toby Stuart,article
+2026-04,123,Joseph Fuller,Joseph Fuller,article
+2026-04,123,Gareth Flynn,Gareth Flynn,article
+2026-04,123,Tanuj Kapilashrami,Tanuj Kapilashrami,article
+2026-04,123,Jaison Williams,Jaison Williams,article
+2026-04,123,John Winsor,John Winsor,article
+2026-04,123,Michael Beygelman,Michael Beygelman,article
+2026-04,127,"Ludek Stehlik, PhD",Ludek Stehlik,tool
+2026-04,127,Toby Culshaw,Toby Culshaw,tool
+2026-04,131,"Adam McKinnon, PhD.",Adam McKinnon,tool
+2026-04,131,"Joe Patten, PhD",Joe Patten,tool
+2026-05,1,Andrew Winston,Andrew Winston,article
+2026-05,35,Nikolaus S. Lang,Nikolaus S. Lang,research
+2026-05,35,Alan Iny,Alan Iny,research
+2026-05,35,Prof. Dr. Ulrich Pidun,Ulrich Pidun,research
+2026-05,35,Melissa Christensen,Melissa Christensen,research
+2026-05,35,Jeffrey Sprong,Jeffrey Sprong,research
+2026-05,35,"Adam Job, PhD",Adam Job,research
+2026-05,39,Richard Florida,Richard Florida,article
+2026-05,39,"Masaki Hamura, Ph.D.",Masaki Hamura,article
+2026-05,39,Vladislav Boutenko,Vladislav Boutenko,article
+2026-05,39,Natalia Konyukova,Natalia Konyukova,article
+2026-05,43,Sandra Durth,Sandra Durth,article
+2026-05,47,"Madhura Chakrabarti, PhD",Madhura Chakrabarti,video
+2026-05,47,Dawn Klinghoffer,Dawn Klinghoffer,video
+2026-05,47,Jeremy Shapiro,Jeremy Shapiro,video
+2026-05,51,Cole Napper,Cole Napper,article
+2026-05,55,Andrew Marritt,Andrew Marritt,article
+2026-05,57,"Colby Kennedy Nesbitt, Ph.D.",Colby Kennedy Nesbitt,article
+2026-05,57,Yuyan Sun,Yuyan Sun,article
+2026-05,57,Dan Riley,Dan Riley,article
+2026-05,57,"Serena H. Huang, Ph.D.",Serena H. Huang,article
+2026-05,57,Max Blumberg,Max Blumberg,article
+2026-05,57,"Arjun Asokakumar, MMA, CHRL",Arjun Asokakumar,article
+2026-05,62,Adèle Jacquard,Adèle Jacquard,research
+2026-05,62,Isabelle Leliaert,Isabelle Leliaert,research
+2026-05,62,Till Alexander Leopold,Till Alexander Leopold,research
+2026-05,66,André Fortange,André Fortange,article
+2026-05,66,Volker Jacobs,Volker Jacobs,article
+2026-05,70,Paul Rubenstein,Paul Rubenstein,article
+2026-05,70,Rachel Farley,Rachel Farley,article
+2026-05,70,Cathy Powell,Cathy Powell,article
+2026-05,75,Sylvain Johansson,Sylvain Johansson,research
+2026-05,75,Anu Madgavkar,Anu Madgavkar,research
+2026-05,75,Ulf Schrader,Ulf Schrader,research
+2026-05,75,María Jesús Ramírez Larraín,María Jesús Ramírez Larraín,research
+2026-05,75,Xavier Rigby,Xavier Rigby,research
+2026-05,79,Andrea Derler,Andrea Derler,research
+2026-05,79,Manda Winlaw,Manda Winlaw,research
+2026-05,79,Erfaneh Mahmoudzadeh,Erfaneh Mahmoudzadeh,research
+2026-05,79,Dani H.,Dani H.,research
+2026-05,79,Julien Legret,Julien Legret,research
+2026-05,79,Johanna Lynn,Johanna Lynn,research
+2026-05,84,Jason Averbook,Jason Averbook,article
+2026-05,88,"Bradley Wilson, Ph.D.",Bradley Wilson,article
+2026-05,93,Matthew Kropp,Matthew Kropp,article
+2026-05,93,Julie Bedard,Julie Bedard,article
+2026-05,93,Emma Wiles,Emma Wiles,article
+2026-05,93,Megan H.,Megan Hsu,article
+2026-05,93,"Lisa Krayer, PhD",Lisa Krayer,article
+2026-05,97,Diane Gherson,Diane Gherson,podcast
+2026-05,97,Dr. David Rock,David Rock,podcast
+2026-05,97,Katy George,Katy George,podcast
+2026-05,97,Molly Wood,Molly Wood,podcast
+2026-05,97,Alexis Fink,Alexis Fink,podcast
+2026-05,97,"Sanja Licina, Ph.D.",Sanja Licina,podcast
+2026-05,97,Sue Lam,Sue Lam,podcast
+2026-05,97,Cole Napper,Cole Napper,podcast
+2026-05,97,Alexis Krivkovich,Alexis Krivkovich,podcast
+2026-05,97,Lucia Rahilly,Lucia Rahilly,podcast
+2026-05,101,Adam Grant,Adam Grant,video
+2026-05,101,Molly Graham,Molly Graham,video
+2026-05,106,Anthony Nyberg,Anthony Nyberg,book
+2026-05,106,Rebecca Kehoe,Rebecca Kehoe,book
+2026-05,106,Dave Ulrich,Dave Ulrich,book
+2026-05,106,Patrick Wright,Patrick Wright,book
+2026-05,106,Lynda Gratton,Lynda Gratton,book
+2026-05,106,"Peter Fasolo, Ph.D.",Peter Fasolo,book
+2026-05,106,Adam Steinbach,Adam Steinbach,book
+2026-05,106,Nickle LaMoreaux,Nickle Lamoreaux,book
+2026-05,106,Brandie Brooks,Brandie Brooks,book
+2026-05,106,Kelli Jordan,Kelli Jordan,book
+2026-05,106,David Kryscynski,David Kryscynski,book
+2026-05,106,Pete Ramstad,Pete Ramstad,book
+2026-05,106,John Boudreau,John Boudreau,book
+2026-05,115,Mattijs Mol,Mattijs Mol,podcast
+2026-05,115,Phil Kirschner,Phil Kirschner,podcast
+2026-05,115,Jamie Nevshehir,Jamie Nevshehir,podcast
+2026-05,115,Paul Rubenstein,Paul Rubenstein,podcast
+2026-05,115,"Kate O'Neill, CSP®",Kate O'Neill,podcast
+2026-05,115,Chris Eigeland,Chris Eigeland,podcast
+2026-05,115,Katarina Coppé,Katarina Coppé,podcast
+2026-05,115,Jake Mealy,Jake Mealy,podcast
+2026-05,115,Joe O'Connor,Joe O'Connor,podcast
+2026-05,115,Jared Lindzon,Jared Lindzon,podcast
+2026-05,115,"Rebecca Hinds, PhD",Rebecca Hinds,podcast
+2026-05,119,Joe Schmidt IV,Joe Schmidt IV,article
+2026-05,119,Thomas Otter,Thomas Otter,article
+2026-05,119,Josh Bersin,Josh Bersin,article
+2026-05,119,Anita Lettink,Anita Lettink,article
+2026-05,119,George LaRocque,George LaRocque,article
+2026-06,1,Alexis Saussinan,Alexis Saussinan,article
+2026-06,24,Paul Rubenstein,Paul Rubenstein,article
+2026-06,24,Ekta Lall Mittal,Ekta Lall Mittal,article
+2026-06,32,Karel Eloot,Karel Eloot,research
+2026-06,32,Sandra Durth,Sandra Durth,research
+2026-06,32,Ulf Schrader,Ulf Schrader,research
+2026-06,32,Vincent Bérubé,Vincent Bérubé,research
+2026-06,32,Julian Kirchherr,Julian Kirchherr,research
+2026-06,37,Vinciane Beauchene,Vinciane Beauchene,research
+2026-06,37,Sylvain Duranton,Sylvain Duranton,research
+2026-06,37,David Martin,David Martin,research
+2026-06,37,Vanessa Lyon,Vanessa Lyon,research
+2026-06,37,Jeff Walters,Jeff Walters,research
+2026-06,41,"Rebecca Hinds, PhD",Rebecca Hinds,research
+2026-06,41,Bob Sutton,Bob Sutton,research
+2026-06,41,Paul Leonardi,Paul Leonardi,research
+2026-06,41,Stephanie Baladi,Stephanie Baladi,research
+2026-06,45,Jeslyn Brouwers,Jeslyn Brouwers,article
+2026-06,45,Avani Solanki Prabhakar,Avani Solanki Prabhakar,article
+2026-06,45,Michael Arena,Michael Arena,article
+2026-06,45,Eric Anicich,Eric Anicich,article
+2026-06,51,Andrew Marritt,Andrew Marritt,article
+2026-06,53,Max Blumberg,Max Blumberg,article
+2026-06,53,Luc-Olivier L.,Luc-Olivier Laleve,article
+2026-06,53,Jimmy Zhang,Jimmy Zhang,article
+2026-06,53,Tyler Weeks,Tyler Weeks,article
+2026-06,53,"Colby Kennedy Nesbitt, Ph.D.",Colby Kennedy Nesbitt,article
+2026-06,53,Paul Rubenstein,Paul Rubenstein,article
+2026-06,58,Richard Rosenow,Richard Rosenow,article
+2026-06,61,Dave Ulrich,Dave Ulrich,article
+2026-06,66,Matt M.,Matt M.,article
+2026-06,66,Dr. Emmanuel Sissimatos,Emmanuel Sissimatos,article
+2026-06,66,Kevin Kelley,Kevin Kelley,article
+2026-06,66,Pragya Maini,Pragya Maini,article
+2026-06,66,Tarun Kajeepeta,Tarun Kajeepeta,article
+2026-06,69,"Oliver Humphries FCIPD, ACA",Oliver Humphries,article
+2026-06,69,Peter Brown MBE,Peter Brown,article
+2026-06,69,Isabelle Leliaert,Isabelle Leliaert,article
+2026-06,69,Till Alexander Leopold,Till Alexander Leopold,article
+2026-06,69,Saadia Zahidi,Saadia Zahidi,article
+2026-06,69,John Brazier,John Brazier,article
+2026-06,69,Cheney Hamilton,Cheney Hamilton,article
+2026-06,69,Jean-Baptiste Audrerie,Jean-Baptiste Audrerie,article
+2026-06,69,Kaelyn Lowmaster,Kaelyn Lowmaster,article
+2026-06,69,Amy Edmondson,Amy Edmondson,article
+2026-06,69,Dr Tomas Chamorro-Premuzic,Tomas Chamorro-Premuzic,article
+2026-06,74,Marc Zao-Sanders,Marc Zao-Sanders,article
+2026-06,78,JESS VON BANK,JESS VON BANK,article
+2026-06,83,Jon Miller,Jon Miller,article
+2026-06,83,Drew Keller,Drew Keller,article
+2026-06,86,Adam Grant,Adam Grant,article
+2026-06,86,Marissa Solomon Shandell,Marissa Solomon Shandell,article
+2026-06,86,Courtney Elliott,Courtney Elliott,article
+2026-06,92,Christopher Stanton,Christopher Stanton,article
+2026-06,96,Benedict Evans,Benedict Evans,podcast
+2026-06,96,Lenny Rachitsky,Lenny Rachitsky,podcast
+2026-06,96,Angela LE MATHON,Angela Le Mathon,podcast
+2026-06,96,"Sandra Loughlin, PhD",Sandra Loughlin,podcast
+2026-06,96,Cole Napper,Cole Napper,podcast
+2026-06,96,Lara Albert,Lara Albert,podcast
+2026-06,96,Jason Averbook,Jason Averbook,podcast
+2026-06,96,Alexis Krivkovich,Alexis Krivkovich,podcast
+2026-06,96,Anu Madgavkar,Anu Madgavkar,podcast
+2026-06,96,Lucia Rahilly,Lucia Rahilly,podcast
+2026-06,100,James Elfer,James Elfer,video
+2026-06,100,Prasad Setty,Prasad Setty,video
+2026-06,104,Sonia Mooney,Sonia Mooney,book
+2026-06,108,Joe O'Connor,Joe O'Connor,podcast
+2026-06,108,Jared Lindzon,Jared Lindzon,podcast
+2026-06,108,"Rebecca Hinds, PhD",Rebecca Hinds,podcast
+2026-06,108,Sharon Doherty,Sharon Doherty,podcast
+2026-06,108,Mikaël Wornoo,Mikael Wornoo,podcast
+2026-06,108,Zaka Farhat,Zaka Farhat,podcast
+2026-06,108,Katarina Coppé,Katarina Coppé,podcast
+2026-06,108,Jake Mealy,Jake Mealy,podcast
+2026-06,109,Mikaël Wornoo,Mikael Wornoo,roundup
+2026-06,109,Zaka Farhat,Zaka Farhat,roundup
+2026-06,109,Cheney Hamilton,Cheney Hamilton,roundup
+2026-06,109,"David Perring, FLPI",David Perring,roundup
+2026-06,109,Jason Averbook,Jason Averbook,roundup
+2026-06,109,Jordan Hammerstad,Jordan Hammerstad,roundup
+2026-06,109,Chris Havrilla,Chris Havrilla,roundup
+2026-06,109,Alexandra Nawrat,Alexandra Nawrat,roundup
+2026-06,109,Jessica Z.,Jessica Zwaan,roundup
+2026-07,30,"Jacqui Brassey, PhD, MA, MAfN",Jacqui Brassey,article
+2026-07,30,Julie Goran,Julie Goran,article
+2026-07,30,Alexis Krivkovich,Alexis Krivkovich,article
+2026-07,30,Kate Smaje,Kate Smaje,article
+2026-07,34,Ara Kharazian,Ara Kharazian,research
+2026-07,34,Lisa K. Simon,Lisa K. Simon,research
+2026-07,34,Ryan Stevens,Ryan Stevens,research
+2026-07,38,Joe Atkinson,Joe Atkinson,research
+2026-07,38,Peter Brown MBE,Peter Brown,research
+2026-07,38,Sarah Streator Brown,Sarah Streator Brown,research
+2026-07,42,Matthew Candy,Matthew Candy,research
+2026-07,42,Neil Dhar,Neil Dhar,research
+2026-07,42,Stephen Kelly,Stephen Kelly,research
+2026-07,42,Monica Logan,Monica Logan,research
+2026-07,42,Cathy Fillare,Cathy Fillare,research
+2026-07,46,Stacia Garr,Stacia Garr,article
+2026-07,46,Priyanka Mehrotra,Priyanka Mehrotra,article
+2026-07,49,Randy Bean,Randy Bean,article
+2026-07,49,Dr. Erik Strauss,Erik Strauss,article
+2026-07,49,Randeep Singh,Randeep Singh,article
+2026-07,52,Luka Babic,Luka Babic,article
+2026-07,52,Richard Rosenow,Richard Rosenow,article
+2026-07,52,Maria Nolazco Masson,Maria Nolazco Masson,article
+2026-07,52,Pietro Mazzoleni,Pietro Mazzoleni,article
+2026-07,52,Paul Rubenstein,Paul Rubenstein,article
+2026-07,54,Patrick Coolen,Patrick Coolen,research
+2026-07,54,Matthew Diabes,Matthew Diabes,research
+2026-07,54,"Stephanie Murphy, Ph.D.",Stephanie Murphy,research
+2026-07,54,Maria Nolazco Masson,Maria Nolazco Masson,research
+2026-07,54,Andrew Pitts,Andrew Pitts,research
+2026-07,54,Richard Rosenow,Richard Rosenow,research
+2026-07,60,Sandra Durth,Sandra Durth,article
+2026-07,60,Bryan Hancock,Bryan Hancock,article
+2026-07,60,Dr. Asmus Komm,Asmus Komm,article
+2026-07,60,Ulf Schrader,Ulf Schrader,article
+2026-07,63,Dave Ulrich,Dave Ulrich,article
+2026-07,63,Sergio Caredda,Sergio Caredda,article
+2026-07,63,Jason Averbook,Jason Averbook,article
+2026-07,63,"Ludek Stehlik, PhD",Ludek Stehlik,article
+2026-07,67,Tania Zulu Holt,Tania Zulu Holt,article
+2026-07,67,Tunde Olanrewaju CBE,Tunde Olanrewaju,article
+2026-07,67,Ulf Schrader,Ulf Schrader,article
+2026-07,67,Maria C. Ocampo Mercado,Maria C. Ocampo Mercado,article
+2026-07,67,Mikaël Wornoo,Mikael Wornoo,article
+2026-07,67,Priyanku Nandi,Priyanku Nandi,article
+2026-07,67,Raffaella Sadun,Raffaella Sadun,article
+2026-07,67,Avery Forman,Avery Forman,article
+2026-07,70,Sagar Goel,Sagar Goel,article
+2026-07,70,David Martin,David Martin,article
+2026-07,70,"Charikleia Kaffe, PhD",Charikleia Kaffe,article
+2026-07,74,Andrew Marritt,Andrew Marritt,article
+2026-07,78,Dr Tomas Chamorro-Premuzic,Tomas Chamorro-Premuzic,article
+2026-07,82,Alyson Meister,Alyson Meister,article
+2026-07,82,Nele Dael,Nele Dael,article
+2026-07,82,David Bach,David Bach,article
+2026-07,86,John Sumser,John Sumser,article
+2026-07,89,Kelly Bradley,Kelly Bradley,podcast
+2026-07,89,William Kerr,William Kerr,podcast
+2026-07,89,Rob Briner,Rob Briner,podcast
+2026-07,89,Bruce Daisley,Bruce Daisley,podcast
+2026-07,89,Lara Martinez Gonzalez,Lara Martinez Gonzalez,podcast
+2026-07,89,Julius Schelstraete 🐺,Julius Schelstraete,podcast
+2026-07,89,Alexis Fink,Alexis Fink,podcast
+2026-07,89,Cole Napper,Cole Napper,podcast
+2026-07,89,"Amy Frost Stevenson, PhD",Amy Stevenson,podcast
+2026-07,93,Amy Edmondson,Amy Edmondson,video
+2026-07,97,Travis Hahler,Travis Hahler,book
+2026-07,101,David Schatsky,David Schatsky,research
+2026-07,104,Phil Le-Brun,Phil Le-Brun,roundup
+2026-07,104,Jana Werner,Jana Werner,roundup
+2026-07,104,Parker Mitchell,Parker Mitchell,roundup
+2026-07,104,Travis Hahler,Travis Hahler,roundup
+2026-07,104,Alexandra Nawrat,Alexandra Nawrat,roundup
+2026-07,104,Kathi Enderes,Kathi Enderes,roundup
+2026-07,104,Tami Nutt,Tami Nutt,roundup
+2026-07,104,Anita Lettink,Anita Lettink,roundup
+2026-07,104,Tony Truong,Tony Truong,roundup
+2026-08,7,Mikaël Wornoo,Mikael Wornoo,article
+2026-08,29,Aaron De Smet,Aaron De Smet,article
+2026-08,29,Drew Goldstein,Drew Goldstein,article
+2026-08,29,Holly Price,Holly Price,article
+2026-08,29,Tanguy Catlin,Tanguy Catlin,article
+2026-08,29,Laura Pineault,Laura Pineault,article
+2026-08,29,"Nicolette Rainone, Ph.D.",Nicolette Rainone,article
+2026-08,29,Susann Almasi,Susann Almasi,article
+2026-08,34,Avani Solanki Prabhakar,Avani Solanki Prabhakar,research
+2026-08,34,Alicia Lenart,Alicia Lenart,research
+2026-08,34,"Molly Sands, PhD",Molly Sands,research
+2026-08,39,Gary Hamel,Gary Hamel,article
+2026-08,39,Michele Zanini,Michele Zanini,article
+2026-08,39,Matthew Kropp,Matthew Kropp,article
+2026-08,39,Julie Bedard,Julie Bedard,article
+2026-08,39,Clark O'Niell,Clark O'Niell,article
+2026-08,39,Sylvain Duranton,Sylvain Duranton,article
+2026-08,39,Megan Hsu,Megan Hsu,article
+2026-08,39,Maya Bodan,Maya Bodan,article
+2026-08,39,Monika Mahto,Monika Mahto,article
+2026-08,39,Thomas Otter,Thomas Otter,article
+2026-08,39,Lance Haun,Lance Haun,article
+2026-08,43,🚀 Marc Steven Ramos 🚀,Marc Steven Ramos,article
+2026-08,47,Mika Ruokonen,Mika Ruokonen,article
+2026-08,47,Paavo Ritala,Paavo Ritala,article
+2026-08,49,Paul Rubenstein,Paul Rubenstein,article
+2026-08,49,Julian Holmes,Julian Holmes,article
+2026-08,49,Jaap Veldkamp,Jaap Veldkamp,article
+2026-08,49,Irma Doze,Irma Doze,article
+2026-08,49,Max Blumberg,Max Blumberg,article
+2026-08,49,"Sandra Loughlin, PhD",Sandra Loughlin,article
+2026-08,49,"Colby Kennedy Nesbitt, Ph.D.",Colby Kennedy Nesbitt,article
+2026-08,49,Cole Napper,Cole Napper,article
+2026-08,54,Dr. Asmus Komm,Asmus Komm,article
+2026-08,54,Bryan Hancock,Bryan Hancock,article
+2026-08,54,Sandra Durth,Sandra Durth,article
+2026-08,58,Dave Ulrich,Dave Ulrich,article
+2026-08,64,Marc Effron,Marc Effron,article
+2026-08,67,Randall (Randy) Beck,Randall Beck,article
+2026-08,67,"Joe Dettmann, Ph.D.",Joe Dettmann,article
+2026-08,67,Kim Billeter,Kim Billeter,article
+2026-08,67,Gerard Osei-Bonsu,Gerard Osei-Bonsu,article
+2026-08,67,John Brazier,John Brazier,article
+2026-08,67,Katarina Berg,Katarina Berg,article
+2026-08,67,Bettina Dietsche,Bettina Dietsche,article
+2026-08,67,Arvind KC,Arvind KC,article
+2026-08,70,Kyle Forrest,Kyle Forrest,research
+2026-08,70,Chetan Jain,Chetan Jain,research
+2026-08,70,Maya Bodan,Maya Bodan,research
+2026-08,70,Greg Vert,Greg Vert,research
+2026-08,70,Bhawna Bist,Bhawna Bist,research
+2026-08,70,Franz Gilbert,Franz Gilbert,research
+2026-08,70,Arthur Mazor,Arthur Mazor,research
+2026-08,70,Simona Spelman,Simona Spelman,research
+2026-08,70,Derek Polzien,Derek Polzien,research
+2026-08,75,Bryan Hancock,Bryan Hancock,article
+2026-08,75,Charlotte Seiler,Charlotte Seiler,article
+2026-08,80,Andrew Marritt,Andrew Marritt,article
+2026-08,85,Ina Toegel,Ina Toegel,article
+2026-08,85,Jean-Louis Barsoux,Jean-Louis Barsoux,article
+2026-08,89,Fanny Potier-Koninckx,Fanny Potier-Koninckx,article
+2026-08,89,Brittany Heflin,Brittany Heflin,article
+2026-08,93,David Wilkins,David Wilkins,article
+2026-08,93,Stacia Garr,Stacia Garr,article
+2026-08,93,Philip Arkcoll,Philip Arkcoll,article
+2026-08,93,Thomas Otter,Thomas Otter,article
+2026-08,97,Erik Brynjolfsson,Erik Brynjolfsson,podcast
+2026-08,97,Allison Ryder,Allison Ryder,podcast
+2026-08,97,Sam Ransbotham,Sam Ransbotham,podcast
+2026-08,97,Jason Averbook,Jason Averbook,podcast
+2026-08,97,JESS VON BANK,JESS VON BANK,podcast
+2026-08,97,Maryjo Charbonnier,Maryjo Charbonnier,podcast
+2026-08,97,Stacia Garr,Stacia Garr,podcast
+2026-08,97,Dani Johnson,Dani Johnson,podcast
+2026-08,97,Girish Ganesan,Girish Ganesan,podcast
+2026-08,97,Kyle Forrest,Kyle Forrest,podcast
+2026-08,97,"Sasha Arjannikova, Ph.D.",Sasha Arjannikova,podcast
+2026-08,97,Cole Napper,Cole Napper,podcast
+2026-08,101,Lynda Gratton,Lynda Gratton,book
+2026-08,114,Eric Dozier,Eric Dozier,roundup
+2026-08,114,Mike Flannagan,Mike Flannagan,roundup
+2026-08,114,Paul Burgess,Paul Burgess,roundup
+2026-08,114,Bettina Dietsche,Bettina Dietsche,roundup
+2026-08,114,Phil Le-Brun,Phil Le-Brun,roundup
+2026-08,114,Jana Werner,Jana Werner,roundup
+2026-08,114,Parker Mitchell,Parker Mitchell,roundup
+2026-08,114,Travis Hahler,Travis Hahler,roundup
+2026-08,114,Jessica Z.,Jessica Zwaan,roundup
+2026-08,114,Stella Ioannidou,Stella Ioannidou,roundup
+2026-08,114,David Wentworth,David Wentworth,roundup
+2026-08,114,Joey Price,Joey Price,roundup
+2026-08,114,Alexandra Nawrat,Alexandra Nawrat,roundup
+2026-08,114,Tony Truong,Tony Truong,roundup
+2026-09,14,"David Mendelsohn, PhD",David Mendelsohn,article
+2026-09,36,Kathleen Hogan,Kathleen Hogan,article
+2026-09,40,Gavin Parker,Gavin Parker,article
+2026-09,40,Caryn Katsikogianis,Caryn Katsikogianis,article
+2026-09,40,Alan Wong,Alan Wong,article
+2026-09,40,Simon Murphy,Simon Murphy,article
+2026-09,40,Nicole Sibilio,Nicole Sibilio,article
+2026-09,44,Dan Tinkoff,Dan Tinkoff,article
+2026-09,44,Lieven Van der Veken,Lieven Van der Veken,article
+2026-09,44,Michael Chui,Michael Chui,article
+2026-09,44,Tara Balakrishnan,Tara Balakrishnan,article
+2026-09,48,Amit Mohindra,Amit Mohindra,article
+2026-09,52,Andrew Marritt,Andrew Marritt,article
+2026-09,55,Brian Goodman,Brian Goodman,article
+2026-09,55,Kayvaun Rowshankish,Kayvaun Rowshankish,article
+2026-09,55,Stephen Reddin,Stephen Reddin,article
+2026-09,55,Marc Solow,Marc Solow,article
+2026-09,55,Eric Lesser,Eric Lesser,article
+2026-09,55,Dr. Asin Tavakoli,Asin Tavakoli,article
+2026-09,57,"Jack Kostal, PhD",Jack Kostal,article
+2026-09,57,Alexandra Nawrat,Alexandra Nawrat,article
+2026-09,57,"Kalifa Oliver, Ph.D.",Kalifa Oliver,article
+2026-09,57,"Ravin Jesuthasan, CFA, FRSA",Ravin Jesuthasan,article
+2026-09,57,Lavinia Mehedințu,Lavinia Mehedințu,article
+2026-09,57,Max Blumberg,Max Blumberg,article
+2026-09,62,Nickle LaMoreaux,Nickle Lamoreaux,research
+2026-09,66,Dave Ulrich,Dave Ulrich,article
+2026-09,66,Kathi Enderes,Kathi Enderes,article
+2026-09,71,Rob Briner,Rob Briner,article
+2026-09,76,Simmi Mehta,Simmi Mehta,research
+2026-09,76,Jason Mancuso,Jason Mancuso,research
+2026-09,76,Russell Klosk (智能虎),Russell Klosk,research
+2026-09,76,Kevin Moss,Kevin Moss,research
+2026-09,79,Joachim Rotzinger,Joachim Rotzinger,research
+2026-09,79,Stephan Fischer,Stephan Fischer,research
+2026-09,84,Fabrizio Dell'Acqua,Fabrizio Dell'Acqua,research
+2026-09,84,Raffaella Sadun,Raffaella Sadun,research
+2026-09,84,Karim Lakhani,Karim Lakhani,research
+2026-09,84,Ethan Mollick,Ethan Mollick,research
+2026-09,84,Yi Han,Yi Han,research
+2026-09,84,Jeff Goldman,Jeff Goldman,research
+2026-09,84,Hari Das Nair,Hari Das Nair,research
+2026-09,84,Stewart Taub,Stewart Taub,research
+2026-09,89,Jayshree Seth,Jayshree Seth,article
+2026-09,89,Amy Edmondson,Amy Edmondson,article
+2026-09,93,Aaron De Smet,Aaron De Smet,article
+2026-09,93,Bonnie Dowling,Bonnie Dowling,article
+2026-09,93,Holly Price,Holly Price,article
+2026-09,93,Ignacio Fantaguzzi,Ignacio Fantaguzzi,article
+2026-09,93,Julia Dhar,Julia Dhar,article
+2026-09,93,Kristy R. Ellmer,Kristy R. Ellmer,article
+2026-09,93,Philip Jameson,Philip Jameson,article
+2026-09,93,David Martin,David Martin,article
+2026-09,93,Vladimir Lukic,Vladimir Lukic,article
+2026-09,93,Vikram Sivakumar,Vikram Sivakumar,article
+2026-09,93,Declan Fitzsimons,Declan Fitzsimons,article
+2026-09,93,Gianpiero Petriglieri,Gianpiero Petriglieri,article
+2026-09,93,Jennifer Louise Petriglieri,Jennifer Louise Petriglieri,article
+2026-09,97,Kate Smaje,Kate Smaje,podcast
+2026-09,97,Brooke Weddle,Brooke Weddle,podcast
+2026-09,97,Bryan Hancock,Bryan Hancock,podcast
+2026-09,97,Lucia Rahilly,Lucia Rahilly,podcast
+2026-09,97,Ian Bailie,Ian Bailie,podcast
+2026-09,97,Julius Schelstraete 🐺,Julius Schelstraete,podcast
+2026-09,97,Q Hamirani,Q Hamirani,podcast
+2026-09,97,Kyle Forrest,Kyle Forrest,podcast
+2026-09,97,Roxanne Bisby Davis,Roxanne Bisby Davis,podcast
+2026-09,97,Cole Napper,Cole Napper,podcast
+2026-09,102,Kelly Jones,Kelly Jones,video
+2026-09,106,Dr. Sebastian Wernicke,Sebastian Wernicke,book
+2026-09,111,Yijia Shao,Yijia Shao,research
+2026-09,111,Dora Z.,Dora Z.,research
+2026-09,111,Vishakh Padmakumar,Vishakh Padmakumar,research
+2026-09,111,Jennifer Wang,Jennifer Wang,research
+2026-09,111,Diyi Yang,Diyi Yang,research
+2026-09,115,Ronni Zehavi,Ronni Zehavi,roundup
+2026-09,115,Thomas Otter,Thomas Otter,roundup
+2026-09,115,Arnnon Geshuri,Arnnon Geshuri,roundup
+2026-09,115,Lynda Gratton,Lynda Gratton,roundup
+2026-09,115,Cheney Hamilton,Cheney Hamilton,roundup
+2026-09,115,Jess Von Bank,JESS VON BANK,roundup
+2026-09,115,Tami Nutt,Tami Nutt,roundup
+2026-09,115,David Forry,David Forry,roundup
+2026-09,115,Alexandra Nawrat,Alexandra Nawrat,roundup
+2026-10,31,Stacia Garr,Stacia Garr,article
+2026-10,31,Thomas Otter,Thomas Otter,article
+2026-10,42,Alexis Krivkovich,Alexis Krivkovich,article
+2026-10,42,Brooke Weddle,Brooke Weddle,article
+2026-10,42,Holly Price,Holly Price,article
+2026-10,42,Vik Sohoni,Vik Sohoni,article
+2026-10,47,Sagar Goel,Sagar Goel,article
+2026-10,47,Julie Bedard,Julie Bedard,article
+2026-10,47,Matthew Kropp,Matthew Kropp,article
+2026-10,47,Ashley Sim,Ashley Sim,article
+2026-10,47,"Charikleia Kaffe, PhD",Charikleia Kaffe,article
+2026-10,50,Josh Bersin,Josh Bersin,article
+2026-10,54,Phil Kirschner,Phil Kirschner,article
+2026-10,57,Andrew Marritt,Andrew Marritt,article
+2026-10,59,"Marina Pearce, PhD",Marina Pearce,article
+2026-10,59,Eric Bokelberg,Eric Bokelberg,article
+2026-10,59,Eric Lesser,Eric Lesser,article
+2026-10,59,Roger Hoerl,Roger Hoerl,article
+2026-10,59,Prof. Dr. Diego Kuonen,Diego Kuonen,article
+2026-10,59,Tom Redman,Tom Redman,article
+2026-10,59,Max Blumberg,Max Blumberg,article
+2026-10,59,Lexy Martin,Lexy Martin,article
+2026-10,59,Dawn Klinghoffer,Dawn Klinghoffer,article
+2026-10,65,Frank van den Brink,Frank van den Brink,research
+2026-10,69,Phil Willburn,Phil Willburn,research
+2026-10,75,María Jesús Ramírez Larraín,María Jesús Ramírez Larraín,article
+2026-10,75,Kweilin Ellingrud,Kweilin Ellingrud,article
+2026-10,75,Tanguy Catlin,Tanguy Catlin,article
+2026-10,75,Diego Castresana Bao,Diego Castresana Bao,article
+2026-10,75,Anna Kortis,Anna Kortis,article
+2026-10,84,Peter Brown MBE,Peter Brown,research
+2026-10,88,Kate Niederhoffer,Kate Niederhoffer,article
+2026-10,88,"Kristina Rapuano, Ph.D.",Kristina Rapuano,article
+2026-10,88,Alex Liebscher,Alex Liebscher,article
+2026-10,88,Alexi Robichaux,Alexi Robichaux,article
+2026-10,88,Jeff Hancock,Jeff Hancock,article
+2026-10,93,Jason Averbook,Jason Averbook,article
+2026-10,97,Beth Stackpole,Beth Stackpole,article
+2026-10,97,Ina Sebastian,Ina Sebastian,article
+2026-10,97,Thomas Haskamp,Thomas Haskamp,article
+2026-10,97,Jan vom Brocke,Jan vom Brocke,article
+2026-10,97,Peter Weill,Peter Weill,article
+2026-10,101,"Gabriella Rosen Kellerman, MD",Gabriella Rosen Kellerman,article
+2026-10,101,David Martin,David Martin,article
+2026-10,101,Julia Dhar,Julia Dhar,article
+2026-10,105,Stacia Garr,Stacia Garr,article
+2026-10,105,Dave Ulrich,Dave Ulrich,article
+2026-10,105,Phil Kirschner,Phil Kirschner,article
+2026-10,105,"Sandra Loughlin, PhD",Sandra Loughlin,article
+2026-10,105,Thomas Otter,Thomas Otter,article
+2026-10,109,Ziad Haider,Ziad Haider,podcast
+2026-10,109,Roberta Fusaro,Roberta Fusaro,podcast
+2026-10,109,Hannah Pritchett,Hannah Pritchett,podcast
+2026-10,109,Joelle Emerson,Joelle Emerson,podcast
+2026-10,109,Meg Bear,Meg Bear,podcast
+2026-10,109,Amy Wilson,Amy Wilson,podcast
+2026-10,109,Prasad Setty,Prasad Setty,podcast
+2026-10,109,🥂 Bill Toast,Bill Toast,podcast
+2026-10,109,"Morgan Depenbusch, PhD",Morgan Depenbusch,podcast
+2026-10,112,Michael Arena,Michael Arena,video
+2026-10,112,Greg Pryor,Greg Pryor,video
+2026-10,117,Jonathan Ferrar,Jonathan Ferrar,book
+2026-10,117,Jay Dorio,Jay Dorio,book
+2026-10,117,"Madhura Chakrabarti, PhD",Madhura Chakrabarti,book
+2026-10,117,Alexis Fink,Alexis Fink,book
+2026-10,117,Dawn Klinghoffer,Dawn Klinghoffer,book
+2026-10,117,Jeremy Shapiro,Jeremy Shapiro,book
+2026-10,117,Ashley Goldsmith,Ashley Goldsmith,book
+2026-10,121,Christina Janzer,Christina Janzer,research
+2026-10,121,Brian Elliott,Brian Elliott,research
+2026-10,125,Michael Rochelle,Michael Rochelle,roundup
+2026-10,125,Michael Wynn,Michael Wynn,roundup
+2026-10,125,Himanshu Palsule,Himanshu Palsule,roundup
+2026-10,125,Jack Buckley,Jack Buckley,roundup
+2026-10,125,Loïc Michel 💎,Loic Michel,roundup
+2026-10,125,Rebecca Wettemann,Rebecca Wettemann,roundup
+2026-10,125,Steve Boese,Steve Boese,roundup
+2026-10,125,Jean-Baptiste Audrerie,Jean-Baptiste Audrerie,roundup
+2026-10,125,John Brazier,John Brazier,roundup
+2026-10,125,Lynda Gratton,Lynda Gratton,roundup
+2026-10,125,Kelly Jones,Kelly Jones,roundup
+2026-10,125,Ronni Zehavi,Ronni Zehavi,roundup
+2026-10,125,Arnnon Geshuri,Arnnon Geshuri,roundup
+2026-10,125,Bettina Dietsche,Bettina Dietsche,roundup
+2026-11,24,Jason Averbook,Jason Averbook,video
+2026-11,24,JESS VON BANK,JESS VON BANK,video
+2026-11,38,Lieven Van der Veken,Lieven Van der Veken,research
+2026-11,38,Sandra Durth,Sandra Durth,research
+2026-11,38,Vinciane Beauchene,Vinciane Beauchene,research
+2026-11,38,David Martin,David Martin,research
+2026-11,42,Jeremy Korst,Jeremy Korst,article
+2026-11,42,Stefano Puntoni,Stefano Puntoni,article
+2026-11,42,"Prasanna ""Sonny"" Tambe","Prasanna ""Sonny"" Tambe",article
+2026-11,46,André Fortange,André Fortange,article
+2026-11,46,Volker Jacobs,Volker Jacobs,article
+2026-11,51,Peter Stevenson,Peter Stevenson,research
+2026-11,51,Karen Shellenback,Karen Shellenback,research
+2026-11,51,Divya Manghat,Divya Manghat,research
+2026-11,51,Ellie Green,Ellie Green,research
+2026-11,55,Max Blumberg,Max Blumberg,article
+2026-11,55,Dave Ulrich,Dave Ulrich,article
+2026-11,60,Andrew Marritt,Andrew Marritt,article
+2026-11,62,"Jack Kostal, PhD",Jack Kostal,article
+2026-11,62,Emma Li,Emma Li,article
+2026-11,62,"Marina Pearce, PhD",Marina Pearce,article
+2026-11,62,Cole Napper,Cole Napper,article
+2026-11,62,Paul Habgood,Paul Habgood,article
+2026-11,62,Amy Baxendale,Amy Baxendale,article
+2026-11,62,"Colby Kennedy Nesbitt, Ph.D.",Colby Kennedy Nesbitt,article
+2026-11,68,Marc Effron,Marc Effron,article
+2026-11,72,Brian Kropp,Brian Kropp,article
+2026-11,72,Brad Warga,Brad Warga,article
+2026-11,72,Jennifer Wilson,Jennifer Wilson,article
+2026-11,76,Mark Whittle,Mark Whittle,article
+2026-11,76,Jessie Knight,Jessie Knight,article
+2026-11,81,Dr Philip Gibbs,Philip Gibbs,article
+2026-11,86,Ashley Whillans,Ashley Whillans,article
+2026-11,91,Sangeet Paul Choudary,Sangeet Paul Choudary,article
+2026-11,95,Laura LaBerge,Laura LaBerge,article
+2026-11,95,Matt Banholzer,Matt Banholzer,article
+2026-11,93,ALEX D’AMICO,Alex D’Amico,article
+2026-11,95,Bruce Delteil,Bruce Delteil,article
+2026-11,98,Stacia Garr,Stacia Garr,article
+2026-11,98,Jason Averbook,Jason Averbook,article
+2026-11,98,Josh Bersin,Josh Bersin,article
+2026-11,98,Thomas Otter,Thomas Otter,article
+2026-11,98,Sharna Wiblen,Sharna Wiblen,article
+2026-11,98,Alexis Fink,Alexis Fink,article
+2026-11,102,Ethan Mollick,Ethan Mollick,podcast
+2026-11,102,Peter Hinssen,Peter Hinssen,podcast
+2026-11,102,Jamil Zaki,Jamil Zaki,podcast
+2026-11,102,Brooke Weddle,Brooke Weddle,podcast
+2026-11,102,Bryan Hancock,Bryan Hancock,podcast
+2026-11,102,Lucia Rahilly,Lucia Rahilly,podcast
+2026-11,102,Adam Grant,Adam Grant,podcast
+2026-11,102,Adi Ignatius,Adi Ignatius,podcast
+2026-11,102,Stacia Garr,Stacia Garr,podcast
+2026-11,102,Dani Johnson,Dani Johnson,podcast
+2026-11,102,David Mallon,David Mallon,podcast
+2026-11,106,"Ravin Jesuthasan, CFA, FRSA",Ravin Jesuthasan,video
+2026-11,110,Michael Arena,Michael Arena,book
+2026-11,110,Greg Pryor,Greg Pryor,book
+2026-11,110,JESS VON BANK,JESS VON BANK,book
+2026-11,115,"Theresa M. Welbourne, PhD",Theresa M. Welbourne,research
+2026-11,115,Miranda Welbourne Eleázar,Miranda Welbourne Eleázar,research
+2026-11,115,"Joshua White, Ph.D.",Joshua White,research
+2026-11,115,Courtney Vinopal,Courtney Vinopal,research
+2026-11,115,Alexis Fink,Alexis Fink,research
+2026-11,119,Dr. Sebastian Wernicke,Sebastian Wernicke,roundup
+2026-11,119,Sonia FOSSE,Sonia Fosse,roundup
+2026-11,119,Avani Solanki Prabhakar,Avani Solanki Prabhakar,roundup
+2026-11,119,Melissa M. Reeve,Melissa M. Reeve,roundup
+2026-11,119,Michael Rochelle,Michael Rochelle,roundup
+2026-11,119,Pete A. Tiliakos,Pete A. Tiliakos,roundup
+2026-11,119,Rebecca Wettemann,Rebecca Wettemann,roundup
+2026-11,119,Alexandra Nawrat,Alexandra Nawrat,roundup
+2026-11,119,Jack Buckley,Jack Buckley,roundup
+2026-11,119,Michael Arena,Michael Arena,roundup
+2026-11,119,Greg Pryor,Greg Pryor,roundup
+2026-11,119,Loïc Michel 💎,Loic Michel,roundup
+2026-12,32,"Marta Golin, PhD",Marta Golin,research
+2026-12,32,"Ximena Játiva, PhD",Ximena Játiva,research
+2026-12,32,Till Alexander Leopold,Till Alexander Leopold,research
+2026-12,32,Ricky LI,Ricky Li,research
+2026-12,36,Alexis Krivkovich,Alexis Krivkovich,article
+2026-12,36,Brooke Weddle,Brooke Weddle,article
+2026-12,36,Deepak Mahadevan,Deepak Mahadevan,article
+2026-12,36,Roger Roberts,Roger Roberts,article
+2026-12,36,Tom Welchman,Tom Welchman,article
+2026-12,36,Marie Bäckström-Twallin,Marie Bäckström-Twallin,article
+2026-12,40,"Rebecca Hinds, PhD",Rebecca Hinds,article
+2026-12,40,Bob Sutton,Bob Sutton,article
+2026-12,44,Maxim Massenkoff,Maxim Massenkoff,article
+2026-12,44,Peter McCrory,Peter McCrory,article
+2026-12,48,Eric Bradlow,Eric Bradlow,article
+2026-12,48,James Crowley,James Crowley,article
+2026-12,48,Kenneth Munie,Kenneth Munie,article
+2026-12,48,Selen Karaca-Griffin,Selen Karaca-Griffin,article
+2026-12,48,Liz Beard,Liz Beard,article
+2026-12,48,Russel Walters,Russel Walters,article
+2026-12,48,André Fortange,André Fortange,article
+2026-12,48,Volker Jacobs,Volker Jacobs,article
+2026-12,53,Amit Mohindra,Amit Mohindra,article
+2026-12,57,Max Blumberg,Max Blumberg,article
+2026-12,57,Dave Ulrich,Dave Ulrich,article
+2026-12,57,"Michael M. Moon, PhD",Michael M. Moon,article
+2026-12,57,"Colby Kennedy Nesbitt, Ph.D.",Colby Kennedy Nesbitt,article
+2026-12,57,Daniel Maurath,Daniel Maurath,article
+2026-12,57,Alexis Saussinan,Alexis Saussinan,article
+2026-12,57,Alexandra Nawrat,Alexandra Nawrat,article
+2026-12,61,Andrew Spence,Andrew Spence,article
+2026-12,61,Matteo Cellini,Matteo Cellini,article
+2026-12,61,Dave Ulrich,Dave Ulrich,article
+2026-12,61,Kevin Oakes,Kevin Oakes,article
+2026-12,61,Amber Grewal,Amber Grewal,article
+2026-12,66,James Kilgour,James Kilgour,article
+2026-12,66,Maya Bodan,Maya Bodan,article
+2026-12,66,Casey Caram,Casey Caram,article
+2026-12,66,Harini Angara,Harini Angara,article
+2026-12,69,Ruud Rikhof,Ruud Rikhof,article
+2026-12,74,Stacia Garr,Stacia Garr,article
+2026-12,78,Harry Carr,Harry Carr,research
+2026-12,78,Erik Leiden,Erik Leiden,research
+2026-12,78,Dan Restuccia,Dan Restuccia,research
+2026-12,78,Matt Sigelman,Matt Sigelman,research
+2026-12,78,Mariano Mamertino,Mariano Mamertino,research
+2026-12,78,Gaius Ahamide,Gaius Ahamide,research
+2026-12,78,Sara Tiew,Sara Tiew,research
+2026-12,78,Kulshaan Singh,Kulshaan Singh,research
+2026-12,83,"Sumer Vaid, Ph.D.",Sumer Vaid,article
+2026-12,83,Tarun R Kodnani,Tarun R Kodnani,article
+2026-12,83,Varun R Kodnani,Varun R Kodnani,article
+2026-12,83,Ashley Whillans,Ashley Whillans,article
+2026-12,88,Zak Dychtwald,Zak Dychtwald,article
+2026-12,93,Phil Kirschner,Phil Kirschner,article
+2026-12,93,Paul Rubenstein,Paul Rubenstein,article
+2026-12,93,Anita Lettink,Anita Lettink,article
+2026-12,93,JESS VON BANK,JESS VON BANK,article
+2026-12,93,Jason Averbook,Jason Averbook,article
+2026-12,97,Tanuj Kapilashrami,Tanuj Kapilashrami,podcast
+2026-12,97,"Ravin Jesuthasan, CFA, FRSA",Ravin Jesuthasan,podcast
+2026-12,97,Julius Schelstraete 🐺,Julius Schelstraete,podcast
+2026-12,97,Andrew Marritt,Andrew Marritt,podcast
+2026-12,97,Matt Alder,Matt Alder,podcast
+2026-12,97,Nir Halevy,Nir Halevy,podcast
+2026-12,97,Alison Beard,Alison Beard,podcast
+2026-12,97,Holly Price,Holly Price,podcast
+2026-12,97,Brooke Weddle,Brooke Weddle,podcast
+2026-12,97,Bryan Hancock,Bryan Hancock,podcast
+2026-12,97,Lucia Rahilly,Lucia Rahilly,podcast
+2026-12,97,Vivienne Ming,Vivienne Ming,podcast
+2026-12,97,Peter Hinssen,Peter Hinssen,podcast
+2026-12,101,Josh Bersin,Josh Bersin,video
+2026-12,105,Julia Dhar,Julia Dhar,book
+2026-12,105,Kristy R. Ellmer,Kristy R. Ellmer,book
+2026-12,105,Philip Jameson,Philip Jameson,book
+2026-12,110,Arjun Ramani,Arjun Ramani,research
+2026-12,110,Whitney Zhang,Whitney Zhang,research
+2026-12,114,Sachit Kamat,Sachit Kamat,roundup
+2026-12,114,Julia Dhar,Julia Dhar,roundup
+2026-12,114,David Mallon,David Mallon,roundup
+2026-12,114,Rebecca Wettemann,Rebecca Wettemann,roundup
+2026-12,114,Anita Lettink,Anita Lettink,roundup
+2026-12,114,Alexandra Nawrat,Alexandra Nawrat,roundup
+2026-12,114,Maxime Legardez Coquin,Maxime Legardez Coquin,roundup
